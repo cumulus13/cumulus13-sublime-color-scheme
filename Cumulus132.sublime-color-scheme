@@ -1,0 +1,299 @@
+{
+    "name": "Cumulus132",
+    "author": "Hadi Cahyadi",
+    "variables": {
+        "background": "#121212",
+        "foreground": "#00FFFF",
+        "caret": "#FFFFFF",
+        "selection": "#272C35",
+        "selection_border": "#FF00FF",
+        "line_highlight": "#2e323d",
+        "cyan": "#00F0F0",
+        "orange": "#f39c12",
+        "yellow": "#FFE66D",
+        "pink": "#ff00aa",
+        "hot_pink": "#f92672",
+        "purple": "#c74ded",
+        "blue": "#7cb7ff",
+        "red": "#ee5d43",
+        "green": "#96E072",
+        "comment": "#A0A1A7cc",
+        "gutter_foreground": "#746f77",
+        "find_highlight": "#59b8b377",
+        "find_highlight_border": "#f39d12b6"
+    },
+    "globals": {
+        "background": "var(background)",
+        "foreground": "var(foreground)",
+        "caret": "var(caret)",
+        "line_highlight": "var(line_highlight)",
+        "selection": "var(selection)",
+        "selection_border": "var(selection_border)",
+        "inactive_selection": "#4F435580",
+        "misspelling": "var(red)",
+        "shadow": "#14151A",
+        "active_guide": "#585C66",
+        "stack_guide": "#333844",
+        "highlight": "var(cyan)",
+        "find_highlight_foreground": "var(foreground)",
+        "find_highlight": "var(find_highlight)",
+        "brackets_options": "underline",
+        "brackets_foreground": "var(foreground)",
+        "bracket_contents_options": "underline",
+        "bracket_contents_foreground": "var(foreground)",
+        "tags_options": "stippled_underline",
+        "gutter": "var(background)",
+        "gutter_foreground": "var(gutter_foreground)"
+    },
+    "rules": [
+        {
+            "name": "Comment",
+            "scope": "comment, punctuation.definition.comment",
+            "foreground": "var(comment)",
+            "font_style": "italic"
+        },
+        {
+            "name": "String",
+            "scope": "string, punctuation.definition.string",
+            "foreground": "var(green)"
+        },
+        {
+            "name": "Number",
+            "scope": "constant.numeric",
+            "foreground": "var(orange)"
+        },
+        {
+            "name": "Built-in constant",
+            "scope": "constant.language",
+            "foreground": "var(red)"
+        },
+        {
+            "name": "User-defined constant",
+            "scope": "constant.character, constant.other",
+            "foreground": "var(red)"
+        },
+        {
+            "name": "Variable",
+            "scope": "variable",
+            "foreground": "#AAAA00",
+            "font_style": "bold"
+        },
+        {
+            "name": "Keyword",
+            "scope": "keyword, storage",
+            "foreground": "#F150F1"
+        },
+        {
+            "name": "Operator",
+            "scope": "keyword.operator",
+            "foreground": "var(red)"
+        },
+        {
+            "name": "Storage",
+            "scope": "storage.type, storage.modifier",
+            "foreground": "var(purple)"
+        },
+        {
+            "name": "Class name",
+            "scope": "entity.name.class, entity.name.type.class",
+            "foreground": "#E7E7E7",
+            "background": "#0000CC",
+            "font_style": "italic"
+        },
+        {
+            "name": "Inherited class",
+            "scope": "entity.other.inherited-class",
+            "foreground": "var(yellow)",
+            "font_style": "underline"
+        },
+        {
+            "name": "Function name",
+            "scope": "entity.name.function",
+            "foreground": "#FFFF00",
+            "background": "#2D0044",
+            "font_style": "bold italic"
+        },
+        {
+            "name": "Function argument",
+            "scope": "variable.parameter",
+            "foreground": "var(orange)"
+        },
+        {
+            "name": "Tag name",
+            "scope": "entity.name.tag",
+            "foreground": "#FF55FF"
+        },
+        {
+            "name": "Tag attribute",
+            "scope": "entity.other.attribute-name",
+            "foreground": "var(orange)"
+        },
+        {
+            "name": "Library function",
+            "scope": "support.function",
+            "foreground": "var(yellow)"
+        },
+        {
+            "name": "Library constant",
+            "scope": "support.constant",
+            "foreground": "var(red)"
+        },
+        {
+            "name": "Library class/type",
+            "scope": "support.type, support.class",
+            "foreground": "var(red)"
+        },
+        {
+            "name": "Invalid",
+            "scope": "invalid",
+            "foreground": "#FFFFFF",
+            "background": "var(red)"
+        },
+        {
+            "name": "Invalid deprecated",
+            "scope": "invalid.deprecated",
+            "foreground": "#FFFFFF",
+            "background": "var(purple)"
+        },
+        {
+            "name": "JSON Key - Level 0",
+            "scope": "source.json meta.structure.dictionary.json support.type.property-name.json",
+            "foreground": "var(cyan)"
+        },
+        {
+            "name": "JSON String",
+            "scope": "source.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json string.quoted.double.json",
+            "foreground": "var(green)"
+        },
+        {
+            "name": "Markup heading",
+            "scope": "markup.heading",
+            "foreground": "var(pink)",
+            "font_style": "bold"
+        },
+        {
+            "name": "Markup bold",
+            "scope": "markup.bold",
+            "foreground": "var(orange)",
+            "font_style": "bold"
+        },
+        {
+            "name": "Markup italic",
+            "scope": "markup.italic",
+            "foreground": "var(purple)",
+            "font_style": "italic"
+        },
+        {
+            "name": "Markup list",
+            "scope": "markup.list",
+            "foreground": "var(yellow)"
+        },
+        {
+            "name": "Markup quote",
+            "scope": "markup.quote",
+            "foreground": "var(comment)"
+        },
+        {
+            "name": "Markup link",
+            "scope": "markup.underline.link, meta.link",
+            "foreground": "var(purple)"
+        },
+        {
+            "name": "Markup inline raw",
+            "scope": "markup.inline.raw, markup.raw.inline",
+            "foreground": "var(green)",
+            "background": "#1a1d24"
+        },
+        {
+            "name": "Markup raw block",
+            "scope": "markup.raw.block",
+            "background": "#0a0c10"
+        },
+        {
+            "name": "Markup inserted",
+            "scope": "markup.inserted",
+            "foreground": "var(green)"
+        },
+        {
+            "name": "Markup deleted",
+            "scope": "markup.deleted",
+            "foreground": "var(red)"
+        },
+        {
+            "name": "Markup changed",
+            "scope": "markup.changed",
+            "foreground": "var(blue)"
+        },
+        {
+            "name": "CSS Class",
+            "scope": "entity.other.attribute-name.class.css",
+            "foreground": "var(yellow)"
+        },
+        {
+            "name": "CSS ID",
+            "scope": "entity.other.attribute-name.id",
+            "foreground": "var(red)"
+        },
+        {
+            "name": "CSS Tag",
+            "scope": "source.css entity.name.tag",
+            "foreground": "var(cyan)"
+        },
+        {
+            "name": "CSS Property",
+            "scope": "support.type.property-name.css",
+            "foreground": "var(yellow)"
+        },
+        {
+            "name": "CSS Units",
+            "scope": "keyword.other.unit.css",
+            "foreground": "var(orange)"
+        },
+        {
+            "name": "Python self",
+            "scope": "variable.language.special.self.python",
+            "foreground": "var(pink)"
+        },
+        {
+            "name": "Python magic function",
+            "scope": "support.function.magic.python",
+            "foreground": "#00FFFF",
+            "background": "#003F00"
+        },
+        {
+            "name": "Python magic method (dunder)",
+            "scope": "entity.name.function.magic.python, support.function.builtin.python",
+            "foreground": "var(red)"
+        },
+        {
+            "name": "JavaScript this",
+            "scope": "variable.language.this.js",
+            "foreground": "var(pink)"
+        },
+        {
+            "name": "JavaScript object property",
+            "scope": "variable.other.object.property.js, variable.other.object.js",
+            "foreground": "var(orange)"
+        },
+        {
+            "name": "Template expression",
+            "scope": "punctuation.definition.template-expression, punctuation.definition.interpolation",
+            "foreground": "var(hot_pink)"
+        },
+        {
+            "name": "Embedded section",
+            "scope": "punctuation.section.embedded",
+            "foreground": "var(hot_pink)"
+        },
+        {
+            "name": "Regular expression",
+            "scope": "string.regexp",
+            "foreground": "var(blue)"
+        },
+        {
+            "name": "Diff Header",
+            "scope": "meta.diff, meta.diff.header",
+            "foreground": "var(comment)"
+        }
+    ]
+}

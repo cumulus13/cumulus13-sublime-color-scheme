@@ -1,0 +1,7 @@
+{
+    "version": "1.0.0",
+    "url": "https://github.com/cumulus13/cumulus13-sublime-color-scheme",
+    "description": "Cumulus13 color scheme for Sublime Text - My dark theme",
+    "author": "Hadi Cahyadi <cumulus13@gmail.com>",
+    "sublime_text": ">=3000"
+}
